@@ -65,10 +65,21 @@ document.addEventListener("DOMContentLoaded", () => {
                         <div class="nav-item dropdown">
                             <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Programs</a>
                             <div class="dropdown-menu bg-light m-0">
-                                <a href="disaster_relief.html" class="dropdown-item">Disaster Relief</a>
-                                <a href="medical_services.html" class="dropdown-item">Medical Services</a>
-                                <a href="environmental_protection.html" class="dropdown-item">Environmental Protection</a>
-                                <a href="peace_building_solution.html" class="dropdown-item">Peace Building & C. Resolution</a>
+                                <a href="what-we-do.html" class="dropdown-item">Disaster Relief</a>
+                                <a href="what-we-do.html" class="dropdown-item">Medical Services</a>
+                                <a href="what-we-do.html" class="dropdown-item">Environmental Protection</a>
+                                <a href="what-we-do.html" class="dropdown-item">Peace Building & C. Resolution</a>
+                            </div>
+                        </div>
+                        <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown"> Where We Work</a>
+                            <div class="dropdown-menu bg-light m-0">
+                                <a href="where_we_work_content.html" class="dropdown-item">USA</a>
+                                <a href="where_we_work_content.html" class="dropdown-item">Uganda</a>
+                                <a href="where_we_work_content.html" class="dropdown-item"> DR Congo</a>
+                                <a href="where_we_work_content.html" class="dropdown-item">Ghana</a>
+                                <a href="where_we_work_content.html" class="dropdown-item">Liberia</a>
+                                <a href="where_we_work_content.html" class="dropdown-item">Central Afr. Rep</a>
                             </div>
                         </div>
                         <a href="contact.html" class="nav-item nav-link">Contact</a>

@@ -71,14 +71,11 @@ document.addEventListener("DOMContentLoaded", () => {
             <div class="copyright pt-5">
                 <div class="row">
                     <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                        &copy; <a class="fw-semi-bold" href="#">Your Site Name</a>, All Right Reserved.
+                        &copy; <a class="fw-semi-bold" href="#">GCI</a>, All Right Reserved.
                     </div>
-                    <div class="col-md-6 text-center text-md-end">
-                        <!--/*** This template is free as long as you keep the below author’s credit link/attribution link/backlink. ***/-->
-                        <!--/*** If you'd like to use the template without the below author’s credit link/attribution link/backlink, ***/-->
-                        <!--/*** you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
-                        Designed By <a class="fw-semi-bold" href="https://htmlcodex.com">HTML Codex</a>
-                    </div>
+                
+
+
                 </div>
             </div>
         </div>
@@ -98,3 +95,11 @@ document.addEventListener("DOMContentLoaded", () => {
 //       <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">SignUp</button>
 //   </div>
 // </div>
+
+
+
+
+{/* <div class="col-md-6 text-center text-md-end">
+
+Designed By <a class="fw-semi-bold" href="https://htmlcodex.com">HTML Codex</a>
+</div> */}
